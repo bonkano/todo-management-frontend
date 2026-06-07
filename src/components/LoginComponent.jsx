@@ -20,10 +20,11 @@ const LoginComponent = () => {
             storeToken(token);
             console.log(token)
 
-            // saveLoggedInUser(username);
+            saveLoggedInUser(username);
             navigator("/todos")
 
-            // window.location.reload(false);
+            // Refresh the page when user logged in
+            window.location.reload(false);
         }).catch(error => {
             console.error(error);
         })
