@@ -18,7 +18,7 @@ function App() {
       return children;
     }
 
-    return <Navigate to="/" />
+    return <Navigate to="/login" replace />
 
   }
 
